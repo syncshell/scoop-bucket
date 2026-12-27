@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.1/syncshell-tui_0.1.1_windows_amd64.zip",
+            "bin": [
+                "syncshell-tui.exe"
+            ],
+            "hash": "49e87c9df0da265f12675868b401a980cb401b2407ece5a9efd15b2644932fa3"
+        },
+        "arm64": {
+            "url": "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.1/syncshell-tui_0.1.1_windows_arm64.zip",
+            "bin": [
+                "syncshell-tui.exe"
+            ],
+            "hash": "fa3a1fd6faf6a38300c04ed932c71cfb0f6f228a65540f89b95d9acdc18edb8e"
+        }
+    },
+    "homepage": "https://github.com/syncshell/syncshell-tui",
+    "license": "MIT",
+    "description": "Keyboard-first terminal interface for Syncthing"
+}
