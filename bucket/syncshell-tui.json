@@ -1,19 +1,19 @@
 {
-    "version": "0.1.3",
+    "version": "0.1.4",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.3/syncshell-tui_0.1.3_windows_amd64.zip",
+            "url": "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.4/syncshell-tui_0.1.4_windows_amd64.zip",
             "bin": [
                 "syncshell-tui.exe"
             ],
-            "hash": "71dce47eff893e0318aab4c705a8a4a9a63d5d62112d0fcdaefa02243621457e"
+            "hash": "c4c1b25190b2859e70258647ea5a2db342487519a0ef1fc21d44a80dff1bf896"
         },
         "arm64": {
-            "url": "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.3/syncshell-tui_0.1.3_windows_arm64.zip",
+            "url": "https://github.com/syncshell/syncshell-tui/releases/download/v0.1.4/syncshell-tui_0.1.4_windows_arm64.zip",
             "bin": [
                 "syncshell-tui.exe"
             ],
-            "hash": "334fb1e138ae47ed244177846ada52d76f75df5b682a5ce90469ca4f6a7b0a0e"
+            "hash": "cf3f49efed8179df3f1070fbf85b2917ad0391cabcb0eb1d00c2350e298719c4"
         }
     },
     "homepage": "https://github.com/syncshell/syncshell-tui",
