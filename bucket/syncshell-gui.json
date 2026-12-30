@@ -1,16 +1,16 @@
 {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Small desktop app for Syncthing",
     "homepage": "https://github.com/syncshell/syncshell-gui",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/syncshell/syncshell-gui/releases/download/v0.2.2/syncshell-gui-windows-x86_64.exe#/syncshell-gui.exe",
-                "https://github.com/syncshell/syncshell-gui/releases/download/v0.2.2/THIRD-PARTY-LICENSES.txt"
+                "https://github.com/syncshell/syncshell-gui/releases/download/v0.2.3/syncshell-gui-windows-x86_64.exe#/syncshell-gui.exe",
+                "https://github.com/syncshell/syncshell-gui/releases/download/v0.2.3/THIRD-PARTY-LICENSES.txt"
             ],
             "hash": [
-                "bd31b321de7fc27f24301ab787022676ac0e48a47551ea00f3e66150c2a3b37f",
+                "cae9fffd8e906e5320619a562875aa7fc9ce0ff9b8e1a401e2b8ca438ae37bed",
                 "b085851df58dd3d5b1822e14567db090bc37d94175cca85c58eb19d52161afc7"
             ]
         }
